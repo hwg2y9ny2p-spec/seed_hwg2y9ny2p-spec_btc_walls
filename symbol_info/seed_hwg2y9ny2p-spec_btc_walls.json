@@ -1,0 +1,10 @@
+{
+  "symbol": ["BTC_WALLS"],
+  "description": ["Live Deribit BTC IV and GEX Walls"],
+  "pricescale":,
+  "minmov":,
+  "timezone": ["Etc/UTC"],
+  "session": ["24x7"],
+  "has_intraday": [false],
+  "has_daily": [true]
+}
